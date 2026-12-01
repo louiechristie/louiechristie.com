@@ -10,6 +10,7 @@
               content="width=device-width, initial-scale=1, shrink-to-fit=no">
         <link rel="stylesheet" href="/stylesheets/stylesheet.css#{{ page.date }}">
         <link rel="stylesheet" href="/stylesheets/nav.css">
+        <script type="module" src="/js/site-header.js"></script>
         <link rel="preconnect" href="https://fonts.googleapis.com">
         <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
         <link href="https://fonts.googleapis.com/css2?family=Anton&family=Roboto:wght@400;900&display=swap"
@@ -32,7 +33,7 @@
     <body>
         <a href="#main" id="skip-link" class="visually-hidden">Skip to main content</a>
         {% block header %}
-            {% include "homepage/home-nav.njk" %}
+            <louie-site-header></louie-site-header>
         {% endblock header %}
         {% block main %}
             <main id="main">
