@@ -48,11 +48,13 @@ const navigations: Navigation[] = [
 			h1: 'Blog',
 		},
 	},
-	// Doesn't work because Dropbox changes the link.
-	// {
-	// 	text: 'Reckona',
-	// 	to: 'https://www.dropbox.com/scl/fi/a4ondvpno7zoq63j9mlph/reckona-dont-forget-to-profit.mp4?rlkey=8zfuxij7rxi6e3gofok2rs6i8&st=ckbj81la&dl=0',
-	// },
+	{
+		text: 'Reckona',
+		to: '/reckona/',
+		expected: {
+			h1: 'Reckona',
+		},
+	},
 ];
 
 test.describe('experiments links', () => {
